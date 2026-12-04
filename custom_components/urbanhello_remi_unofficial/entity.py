@@ -57,14 +57,14 @@ class RemiEntity(CoordinatorEntity[RemiDataUpdateCoordinator]):
             model="Remi",
         )
         if name := remi.get("name"):
-            info["name"] = name
+            info.name = name
         if remi.get("current_firmware_version") is not None:
-            info["sw_version"] = str(remi["current_firmware_version"])
+            info.sw_version = str(remi["current_firmware_version"])
         if serial := remi.get("uniqueID"):
-            info["serial_number"] = serial
+            info.serial_number = serial
         if isinstance(address := remi.get("ipv4Address"), str):
             try:
-                info["configuration_url"] = f"http://{IPv4Address(address)}"
+                info.configuration_url = f"http://{IPv4Address(address)}"
             except ValueError:
                 pass
         return info
