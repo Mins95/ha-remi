@@ -1,3 +1,10 @@
+## 0.6.1 — Compatibilité de la fiche du Rémi avec Home Assistant 2026.12 (2026-12-04)
+
+- Corrige les quatre avertissements `DeviceInfo` que Home Assistant 2026.12 pouvait afficher au chargement du Rémi. L’intégration utilise les attributs pris en charge pour le nom, le firmware, le numéro de série et le lien vers l’appareil.
+- Les données manquantes restent omises et le Rémi conserve ses identifiants dans Home Assistant. La version minimale prise en charge reste 2026.11.0.
+
+Installer la mise à jour dans Marketplace, puis redémarrer Home Assistant.
+
 ## 0.6.0 — Horaires repliables et test sur le Rémi (2026-11-27)
 
 - Dans **Horaires**, le volet indique combien d’horaires sont actifs. Il s’ouvre sur demande en mode Compact et s’affiche ouvert au départ en mode Normal. Le prochain réveil et le prochain coucher restent visibles lorsque leurs heures sont connues.
